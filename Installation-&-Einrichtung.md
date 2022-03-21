@@ -26,10 +26,10 @@ Zunächst das gerade erstellte repo irgendwohin klonen:
 ```
 git clone git@github.com:jemand771/latex-test.git
 ```
-Als nächstes muss die Vorlage als remote eingebunden werden. Das kann entweder über SSH (`git@github.com:DSczyrba/Vorlage-Latex.git`) oder HTTPS (`https://github.com/DSczyrba/Vorlage-Latex.git`) erfolgen. In dieser Anleitung wird SSH verwendet.
+Als nächstes muss die Vorlage als remote eingebunden werden. Das kann entweder über SSH (`git@github.com:ba-latex/Vorlage-Latex.git`) oder HTTPS (`https://github.com/ba-latex/Vorlage-Latex.git`) erfolgen. In dieser Anleitung wird SSH verwendet.
 
 ```
-git remote add vorlage git@github.com:DSczyrba/Vorlage-Latex.git
+git remote add vorlage git@github.com:ba-latex/Vorlage-Latex.git
 git pull vorlage master
 git push origin master
 ```
@@ -63,7 +63,7 @@ Sollten Merge-Konflikte entstehen, müssen diese zunächst gelöst und die Ände
 `git push` nach dem merge nicht vergsesen, um den aktuellen Stand auf GitHub zu veröffentlichen.
 
 ## Manuell
-Alternativ https://github.com/DSczyrba/Vorlage-Latex aufrufen und den aktuellen master als zip herunterladen:
+Alternativ https://github.com/ba-latex/Vorlage-Latex aufrufen und den aktuellen master als zip herunterladen:
 
 ![](https://user-images.githubusercontent.com/19669567/104302835-929f3880-54c9-11eb-80ce-0671766975da.png)
 
