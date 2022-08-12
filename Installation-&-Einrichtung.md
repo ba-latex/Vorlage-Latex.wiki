@@ -31,6 +31,7 @@ Als nächstes muss die Vorlage als remote eingebunden werden. Das kann entweder 
 ```
 git remote add vorlage git@github.com:ba-latex/Vorlage-Latex.git
 git pull vorlage master
+git checkout master
 git push origin master
 ```
 `vorlage` ist dabei der remote-name und kann frei gewählt werden.
